@@ -1,0 +1,9 @@
+[ERROR] Failed to connect to database
+[ERROR] NullReferenceException in ModuleA
+[ERROR] Failed to write file config.json
+[ERROR] Timeout while accessing external API
+[ERROR] IndexOutOfRangeException in ModuleB
+[ERROR] Failed to send email notification
+[ERROR] FileNotFoundException config.xml
+[ERROR] Authentication failed for user Eve
+[ERROR] Failed to update user profile

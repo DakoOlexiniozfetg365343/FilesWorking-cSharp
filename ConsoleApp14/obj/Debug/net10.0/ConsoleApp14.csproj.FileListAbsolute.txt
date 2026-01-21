@@ -1,0 +1,14 @@
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\bin\Debug\net10.0\ConsoleApp14.exe
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\bin\Debug\net10.0\ConsoleApp14.deps.json
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\bin\Debug\net10.0\ConsoleApp14.runtimeconfig.json
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\bin\Debug\net10.0\ConsoleApp14.dll
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\bin\Debug\net10.0\ConsoleApp14.pdb
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.AssemblyInfoInputs.cache
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.AssemblyInfo.cs
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.csproj.CoreCompileInputs.cache
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.dll
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\refint\ConsoleApp14.dll
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.pdb
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ConsoleApp14.genruntimeconfig.cache
+D:\Programming\C#\less2\ConsoleApp14\ConsoleApp14\obj\Debug\net10.0\ref\ConsoleApp14.dll
